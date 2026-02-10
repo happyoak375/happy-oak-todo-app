@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Oak Painting - Lista de Tareas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header class="app-header">
+        <img src="/assets/logo.png" alt="Happy Oak Painting logo" class="app-logo">
+        <h1 class="app-title">Happy Oak Painting <br> Tareas Pendientes</h1>
+    </header>
+
+  <div class="input-group">
+    <input type="text" id="taskInput" placeholder="Nueva tarea..." />
+    <button class="btn-primary" onclick="addTask()">Agregar</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+    <script src="todoapp.js"></script>
+  
+</body>
